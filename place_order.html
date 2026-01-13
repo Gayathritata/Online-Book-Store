@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Place Order</title>
+    <link rel="stylesheet" href="style.css"> <!-- Linking the external stylesheet -->
+</head>
+<body>
+    <h2>Place a Book Order</h2>
+    <form method="POST" action="place_order.php">
+        <label>User ID:</label><br>
+        <input type="number" name="user_id" required><br><br>
+
+        <label>Book ID:</label><br>
+        <input type="number" name="book_id" required><br><br>
+
+        <label>Quantity:</label><br>
+        <input type="number" name="quantity" required><br><br>
+
+        <label>Status:</label><br>
+        <select name="status" required>
+            <option value="Pending">Pending</option>
+            <option value="Confirmed">Confirmed</option>
+            <option value="Cancelled">Cancelled</option>
+        </select><br><br>
+
+        <button type="submit">Submit Order</button>
+    </form>
+</body>
+</html>
